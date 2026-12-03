@@ -1,0 +1,48 @@
+package com.nyx.switchdemo;
+
+import java.util.Scanner;
+
+public class SwitchDemo01 {
+    public static void main(String[] args) {
+        /*
+            需求：键盘录入星期数，显示今天的减肥活动。
+            周一：跑步
+            周二：游泳
+            周三：慢走
+            周四：动感单车
+            周五：拳击
+            周六：爬山
+            周日：好好吃一顿
+        */
+        Scanner sc = new Scanner(System.in);
+        System.out.println("请输入星期数");
+        int week = sc.nextInt();
+        switch (week) {
+            case 1:
+                System.out.println("星期一,跑步");
+                break;
+            case 2:
+                System.out.println("星期二,游泳");
+                break;
+            case 3:
+                System.out.println("星期三,慢走");
+                break;
+            case 4:
+                System.out.println("星期四,动感单车");
+                break;
+            case 5:
+                System.out.println("星期五,拳击");
+                break;
+            case 6:
+                System.out.println("星期六,爬山");
+                break;
+            case 7:
+                System.out.println("星期日,好好吃一顿");
+                break;
+            default:
+                System.out.println("好好吃一顿");
+                break;
+        }
+
+    }
+}
